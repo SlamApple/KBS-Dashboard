@@ -1,0 +1,96 @@
+{
+  "_comment": "Edit freely - changes are picked up automatically. First matching area wins; keywords are matched (case-insensitive) against the test title, then against linked requirements.",
+  "areas": [
+    {
+      "name": "Push Notifications",
+      "keywords": [
+        "push notification"
+      ]
+    },
+    {
+      "name": "Search",
+      "keywords": [
+        "full-text search",
+        "fulltext",
+        "search"
+      ]
+    },
+    {
+      "name": "Data Donation",
+      "keywords": [
+        "data donation"
+      ]
+    },
+    {
+      "name": "DiGA",
+      "keywords": [
+        "diga"
+      ]
+    },
+    {
+      "name": "Child & Vaccination Records",
+      "keywords": [
+        "child record",
+        "dental",
+        "mios",
+        "vaccination",
+        "parental"
+      ]
+    },
+    {
+      "name": "Entitlements (LEI)",
+      "keywords": [
+        "entitlement",
+        " lei "
+      ]
+    },
+    {
+      "name": "Representatives",
+      "keywords": [
+        "representative"
+      ]
+    },
+    {
+      "name": "Billing & Privacy",
+      "keywords": [
+        "billing",
+        "consent",
+        "opt out"
+      ]
+    },
+    {
+      "name": "Medication & e-Prescription",
+      "keywords": [
+        "eprescription",
+        "medication"
+      ]
+    },
+    {
+      "name": "Login, Registration & SSO",
+      "keywords": [
+        "registration",
+        "login",
+        "single-sign-on",
+        "sso"
+      ]
+    },
+    {
+      "name": "Profile & Settings",
+      "keywords": [
+        "e-mail",
+        "profile menu",
+        "protocol",
+        "settings"
+      ]
+    },
+    {
+      "name": "Documents",
+      "keywords": [
+        "document",
+        "photo",
+        "pdf",
+        "image"
+      ]
+    }
+  ]
+}
